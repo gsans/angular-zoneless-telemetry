@@ -1,0 +1,86 @@
+{
+  "environment": {
+    "date": "2026-12-17",
+    "chrome": "159.0.8154.107",
+    "node": "v24.24.0",
+    "os": "Darwin 24.6.0",
+    "cpu": "Intel(R) Core(TM) i7-8559U CPU @ 2.70GHz"
+  },
+  "runsPerMode": 3,
+  "medians": {
+    "zone-default": {
+      "audioTicks": 313,
+      "pulseChecks": 675,
+      "transcriptChecks": 675,
+      "unrelatedCardChecks": 8100,
+      "totalComponentChecks": 9450,
+      "cdWorkMs": 11.4,
+      "meanFrameMs": 16.66,
+      "p95FrameMs": 16.7
+    }
+  },
+  "runs": {
+    "zone-default": [
+      {
+        "mode": "zone-default",
+        "durationMs": 5011,
+        "audioTicks": 313,
+        "transcriptChunks": 50,
+        "toolEvents": 10,
+        "pulseChecks": 674,
+        "transcriptChecks": 674,
+        "unrelatedCardChecks": 8088,
+        "totalComponentChecks": 9436,
+        "framesRecorded": 300,
+        "meanFrameMs": 16.66,
+        "p95FrameMs": 16.7,
+        "maxFrameMs": 16.8,
+        "droppedFramesOver20ms": 0,
+        "cdWorkMs": 11.4,
+        "dspLazyLoaded": false,
+        "httpResourceLoaded": true,
+        "completed": true
+      },
+      {
+        "mode": "zone-default",
+        "durationMs": 5010,
+        "audioTicks": 313,
+        "transcriptChunks": 50,
+        "toolEvents": 10,
+        "pulseChecks": 675,
+        "transcriptChecks": 675,
+        "unrelatedCardChecks": 8100,
+        "totalComponentChecks": 9450,
+        "framesRecorded": 300,
+        "meanFrameMs": 16.67,
+        "p95FrameMs": 16.7,
+        "maxFrameMs": 16.8,
+        "droppedFramesOver20ms": 0,
+        "cdWorkMs": 13.2,
+        "dspLazyLoaded": false,
+        "httpResourceLoaded": true,
+        "completed": true
+      },
+      {
+        "mode": "zone-default",
+        "durationMs": 5010,
+        "audioTicks": 313,
+        "transcriptChunks": 50,
+        "toolEvents": 10,
+        "pulseChecks": 675,
+        "transcriptChecks": 675,
+        "unrelatedCardChecks": 8100,
+        "totalComponentChecks": 9450,
+        "framesRecorded": 301,
+        "meanFrameMs": 16.63,
+        "p95FrameMs": 16.8,
+        "maxFrameMs": 16.8,
+        "droppedFramesOver20ms": 0,
+        "cdWorkMs": 11,
+        "dspLazyLoaded": false,
+        "httpResourceLoaded": true,
+        "completed": true
+      }
+    ]
+  }
+}
