@@ -21,7 +21,7 @@ describe('Angular 22 Zoneless + Signals Telemetry Benchmark', () => {
     const req = httpMock.expectOne('/mock-status.json');
     req.flush({
       agent: 'mission-control-orchestrator',
-      model: 'gemini-3.1-flash-live-preview',
+      model: 'gemini-4-live',
       angularVersion: '22.3.3',
       mode: 'mock-telemetry',
       activeTools: ['search', 'mcp-elicitation'],
@@ -55,7 +55,7 @@ describe('Angular 22 Zoneless + Signals Telemetry Benchmark', () => {
     fixture.detectChanges();
     TestBed.inject(HttpTestingController).expectOne('/mock-status.json').flush({
       agent: 'mission-control-orchestrator',
-      model: 'gemini-3.1-flash-live-preview',
+      model: 'gemini-4-live',
       angularVersion: '22.3.3',
       mode: 'mock-telemetry',
       activeTools: ['search'],
