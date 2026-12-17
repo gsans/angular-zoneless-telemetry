@@ -2,6 +2,8 @@
 
 A small Angular 22 benchmark that counts component checks while a mock voice app streams for 5 seconds. It separates two changes that usually ship together: moving to Signals + `OnPush`, and removing `zone.js`. No API key needed.
 
+![The benchmark app during a run: an audio meter and a live transcript at the top, and below them 12 cards such as Agent Router, MCP Registry and Token Budget, all idle.](docs/benchmark-app.png)
+
 ## Run it
 
 You need Chrome and Node 22.22.3+, 24.15+, or 26+ (`nvm use` picks up `.nvmrc`).
